@@ -1,1 +1,5 @@
+<<<<<<< HEAD
+Ligne modifiée par B.
+=======
 Ligne modifiée par A.
+>>>>>>> cd55358afdafc3bedcb9993833f9f5d3adf1cd46
